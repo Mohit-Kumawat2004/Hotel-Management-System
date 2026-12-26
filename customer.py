@@ -4,14 +4,14 @@ from tkinter import ttk
 import mysql.connector
 import random
 from tkinter import messagebox
-   
+
 class Cust_Win:
     def __init__(self,root): 
         self.root=root
         self.root.title("Hotel Management System")
         self.root.geometry("1295x550+230+220")
 
-        #===============Variables==============#
+        #===============Variables==========-====#
         self.var_ref=StringVar()
         x=random.randint(1000,9999)
         self.var_ref.set(str(x))
