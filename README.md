@@ -2,10 +2,10 @@
 
 Welcome to the **Hotel Management System** built using **Python** 🐍 and **Tkinter** for the user interface, along with a powerful **MySQL** database for data management 🗄️. This system is designed to help manage hotel operations seamlessly with **user authentication**, **room management**, **customer details**, **booking reports**, and **admin access**.
 
-## 🚀 Features:
+## 🚀 Features: 
 - **Admin Panel** with full control over customer data, bookings, and reports 🛠️.
 - **User Authentication** with forgot password functionality and security questions 🔐.
-- **Customer Management**: View, add, update, and delete customer records 🧳.
+- **Customer Management**: View, add, update, and delete customer records  🧳.
 - **Room Management**: Check room availability, add new rooms, and assign bookings 🏠.
 - **Booking & Reports**: Generate and view reports on customer bookings 📊. 
 
